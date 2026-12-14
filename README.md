@@ -1,3 +1,7 @@
+# This repository is **DEPRECATED**
+
+If you are looking for the current StartOS Registry code, it is part of the [Start Technologies Monorepo](https://github.com/Start9Labs/start-technologies)
+
 # Start9 Registry/Publish
 
 This codebase is the reference implementation of the marketplace protocol. These steps assume you are running Linux (or macOS).
